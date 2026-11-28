@@ -1,0 +1,6 @@
+## Abstract
+This paper evaluates a Vision Transformer (ViT) trained from scratch on the CIFAR-100 dataset. With strong regularization the transformer model reaches 95.0% accuracy, outperforming convolutional baselines in our experiments. We also discuss the computational price of self-attention.## Methodology
+The model splits each image into 4x4 patches and applies twelve layers of multi-head self-attention. Training uses AdamW, label smoothing and heavy data augmentation for 300 epochs. Experiments run on the CIFAR-100 dataset with 60000 images in 100 classes. Accuracy is reported as top-1 on the test split.## Results
+The transformer reaches 95.0% accuracy on CIFAR-100, compared with 91.3% for the convolutional baseline.
+## Limitations
+Training cost is high: 210 GPU hours are required, about fifteen times the cost of the convolutional baseline. The approach is sensitive to the amount of regularization and needs large compute budgets.

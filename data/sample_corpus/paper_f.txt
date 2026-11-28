@@ -1,0 +1,6 @@
+## Abstract
+Self-supervised contrastive pretraining reduces the need for labeled images. With only 10% of the labels on CIFAR-100, a pretrained model reaches 91.5% accuracy. We analyze when pretraining helps and when it does not.## Methodology
+We pretrain a convolutional encoder with a contrastive objective on unlabeled images for 500 epochs, then fine-tune using 10% of the CIFAR-100 labels. The baseline is the same encoder trained from scratch. Metrics are top-1 accuracy and label efficiency.## Results
+The pretrained encoder reaches 91.5% accuracy with 10% of the labels, against 78.9% for training from scratch.
+## Limitations
+Pretraining is expensive and was only evaluated with convolutional encoders. Benefits shrink when the downstream dataset differs strongly from the pretraining data.

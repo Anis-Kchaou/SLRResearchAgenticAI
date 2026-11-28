@@ -1,0 +1,6 @@
+## Abstract
+We measure how convolutional networks and vision transformers degrade under common image corruptions such as noise and blur. Transformers lose fewer points of accuracy under corruption, suggesting better robustness to distribution shift.## Methodology
+Models are evaluated on CIFAR-100-C, a version of CIFAR-100 with synthetic corruptions at five severity levels. We compare four convolutional networks and four transformers of similar size. The metric is the relative drop in accuracy under corruption.## Results
+On average, convolutional networks lose 18.2% accuracy under corruption, while transformers lose 11.7%.
+## Limitations
+Only synthetic corruptions are used and natural distribution shifts are not covered. Model sizes are limited to small variants.

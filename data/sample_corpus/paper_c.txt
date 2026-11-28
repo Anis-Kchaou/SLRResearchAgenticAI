@@ -1,0 +1,6 @@
+## Abstract
+We propose a hybrid architecture that combines convolutional stems with attention layers. On ImageNet-100 the hybrid network reaches 93.8% accuracy at a moderate training cost of 38 GPU hours. The design aims to balance the accuracy of transformers and the efficiency of convolutional networks.## Methodology
+The network uses three convolutional stages followed by two stages of windowed self-attention. Training follows a standard recipe with MixUp and CutMix augmentation for 120 epochs. Evaluation uses top-1 accuracy on the ImageNet-100 dataset and measures throughput in images per second.## Results
+The hybrid model achieves 93.8% top-1 accuracy on ImageNet-100, above the convolutional baseline at 92.1%. Throughput is 1.6 times higher than the pure transformer.
+## Limitations
+Results are reported on a single dataset and a single random seed. Ablations on the attention window size are limited.

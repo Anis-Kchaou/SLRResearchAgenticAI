@@ -1,0 +1,6 @@
+## Abstract
+We study a lightweight convolutional neural network (CNN) baseline, ResNet-Lite, for image classification. Experiments on the ImageNet-100 dataset show that the model reaches 92.1% top-1 accuracy while training in 14 GPU hours. We argue that convolutional architectures remain a strong baseline for small and medium image datasets.## Methodology
+ResNet-Lite uses residual blocks with depthwise convolutions and batch normalization. Training uses stochastic gradient descent with cosine learning rate decay for 90 epochs. The ImageNet-100 dataset contains 100 classes with 1300 training images each. Evaluation relies on top-1 accuracy computed on the official validation split.## Results
+ResNet-Lite achieves 92.1% top-1 accuracy on ImageNet-100, which is 3.4 points above a plain ResNet-18 baseline.
+## Limitations
+The evaluation is restricted to a single limited dataset of 100 classes. Generalization to larger label spaces or other domains is not tested. The model also shows weaker robustness to image corruptions.

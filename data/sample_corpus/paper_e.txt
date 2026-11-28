@@ -1,0 +1,6 @@
+## Abstract
+We distill a large vision transformer teacher into a compact convolutional student. On CIFAR-100 the student reaches 94.1% accuracy while being four times smaller and twice as fast at inference as the teacher. Distillation therefore transfers part of the transformer advantage to cheap models.## Methodology
+The teacher is a vision transformer trained on CIFAR-100. The student is a convolutional network trained with a temperature-scaled Kullback-Leibler loss on the soft labels of the teacher. Latency is measured on a single consumer GPU. We use top-1 accuracy and inference latency in milliseconds as metrics.## Results
+The distilled convolutional student reaches 94.1% accuracy on CIFAR-100 with a latency of 3.2 ms per image, against 6.5 ms for the teacher.
+## Limitations
+Distillation requires training the expensive teacher first, so the total training cost is not reduced. The gains depend on the temperature and on the teacher quality.

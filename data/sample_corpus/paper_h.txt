@@ -1,0 +1,6 @@
+## Abstract
+We measure the energy consumption and estimated carbon emissions of training popular vision models. Transformer models consume on average 3.2 times more energy than convolutional networks for comparable accuracy on image classification.## Methodology
+Energy is measured with power meters on a single GPU server over complete training runs. We compare convolutional, transformer and hybrid models on ImageNet-100 and CIFAR-100. Reported metrics are kilowatt-hours and kilograms of CO2 equivalent.## Results
+A transformer run consumes 41 kWh on average versus 12.8 kWh for a convolutional network, and hybrid models use 21 kWh.
+## Limitations
+Measurements cover a single hardware platform and the carbon estimate depends on the local electricity mix.

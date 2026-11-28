@@ -1,0 +1,9 @@
+paper_id,title,authors,year,doi,study_type,domain,file
+paper_a,ResNet-Lite: Convolutional Baselines on ImageNet-100,"Haddad, L.; Ortega, M.",2022,10.9999/demo.001,empirical,computer vision,paper_a.txt
+paper_b,Vision Transformers at Small Scale,"Okafor, S.; Lindqvist, J.; Tanaka, Y.",2023,10.9999/demo.002,empirical,computer vision,paper_b.txt
+paper_c,Hybrid ConvNeXt-Attention Networks for Image Recognition,"Benali, A.; Novak, K.",2024,10.9999/demo.003,empirical,computer vision,paper_c.txt
+paper_d,Data Augmentation Strategies for Small Image Datasets,"Moreau, R.; Silva, P.",2021,10.9999/demo.004,empirical,computer vision,paper_d.txt
+paper_e,Knowledge Distillation for Efficient Image Classifiers,"Zhou, H.; Rossi, E.",2023,10.9999/demo.005,empirical,computer vision,paper_e.txt
+paper_f,Self-Supervised Pretraining for Low-Label Regimes,"Haddad, N.; Weber, C.",2024,10.9999/demo.006,empirical,computer vision,paper_f.txt
+paper_g,Robustness of Image Classifiers under Distribution Shift,"Becker, T.; Idrissi, F.",2022,10.9999/demo.007,benchmark,computer vision,paper_g.txt
+paper_h,Energy and Carbon Cost of Training Vision Models,"Petrov, G.; Amrani, L.",2024,10.9999/demo.008,measurement,computer vision,paper_h.txt

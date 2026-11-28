@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    volumes: ["slr-data:/app/data/db"]
+    environment:
+      SLR_DB_PATH: /app/data/db/slr.db
+  ui:
+    build: .
+    command: streamlit run slr/ui/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    ports: ["8501:8501"]
+    environment:
+      SLR_API_URL: http://api:8000
+    depends_on: [api]
+volumes:
+  slr-data:

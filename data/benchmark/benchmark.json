@@ -1,0 +1,473 @@
+{
+ "name": "slr-demo-benchmark",
+ "corpus": "data/sample_corpus (synthetic)",
+ "items": [
+  {
+   "id": "Q01",
+   "question": "What accuracy does ResNet-Lite reach on ImageNet-100?",
+   "language": "en",
+   "difficulty": "easy",
+   "answerable": true,
+   "expected_answer": "92.1% top-1 accuracy",
+   "relevant": [
+    [
+     "paper_a",
+     1
+    ],
+    [
+     "paper_a",
+     3
+    ]
+   ],
+   "facets": [
+    "result",
+    "dataset"
+   ],
+   "expected_keywords": [
+    "92.1"
+   ]
+  },
+  {
+   "id": "Q02",
+   "question": "Which dataset is used to evaluate the Vision Transformer in the small-scale study?",
+   "language": "en",
+   "difficulty": "easy",
+   "answerable": true,
+   "expected_answer": "CIFAR-100",
+   "relevant": [
+    [
+     "paper_b",
+     1
+    ],
+    [
+     "paper_b",
+     2
+    ]
+   ],
+   "facets": [
+    "dataset"
+   ],
+   "expected_keywords": [
+    "CIFAR-100"
+   ]
+  },
+  {
+   "id": "Q03",
+   "question": "How do transformers compare with convolutional networks in accuracy and training cost?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "Transformers are more accurate (95.0 vs 91.3) but far costlier to train",
+   "relevant": [
+    [
+     "paper_b",
+     1
+    ],
+    [
+     "paper_b",
+     3
+    ],
+    [
+     "paper_h",
+     1
+    ],
+    [
+     "paper_h",
+     3
+    ]
+   ],
+   "facets": [
+    "result",
+    "cost",
+    "comparison"
+   ],
+   "expected_keywords": [
+    "95.0",
+    "GPU"
+   ]
+  },
+  {
+   "id": "Q04",
+   "question": "What are the limitations of ResNet-Lite?",
+   "language": "en",
+   "difficulty": "easy",
+   "answerable": true,
+   "expected_answer": "Single limited dataset, no generalization test",
+   "relevant": [
+    [
+     "paper_a",
+     3
+    ]
+   ],
+   "facets": [
+    "limitation"
+   ],
+   "expected_keywords": [
+    "single",
+    "limited dataset"
+   ]
+  },
+  {
+   "id": "Q05",
+   "question": "Which augmentation method gives the largest accuracy gain on small datasets?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "CutMix, +2.4 points",
+   "relevant": [
+    [
+     "paper_d",
+     1
+    ],
+    [
+     "paper_d",
+     3
+    ]
+   ],
+   "facets": [
+    "method",
+    "result"
+   ],
+   "expected_keywords": [
+    "CutMix",
+    "2.4"
+   ]
+  },
+  {
+   "id": "Q06",
+   "question": "How much energy does training a transformer consume compared with a CNN?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "41 kWh vs 12.8 kWh (3.2x)",
+   "relevant": [
+    [
+     "paper_h",
+     1
+    ],
+    [
+     "paper_h",
+     3
+    ]
+   ],
+   "facets": [
+    "cost",
+    "comparison"
+   ],
+   "expected_keywords": [
+    "3.2",
+    "41"
+   ]
+  },
+  {
+   "id": "Q07",
+   "question": "Does knowledge distillation make models faster at inference?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "Yes, student is twice as fast",
+   "relevant": [
+    [
+     "paper_e",
+     1
+    ],
+    [
+     "paper_e",
+     3
+    ]
+   ],
+   "facets": [
+    "method",
+    "cost"
+   ],
+   "expected_keywords": [
+    "twice",
+    "3.2 ms"
+   ]
+  },
+  {
+   "id": "Q08",
+   "question": "Which method reaches 91.5% accuracy with only 10% of the labels?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "Self-supervised contrastive pretraining",
+   "relevant": [
+    [
+     "paper_f",
+     1
+    ],
+    [
+     "paper_f",
+     3
+    ]
+   ],
+   "facets": [
+    "method",
+    "result"
+   ],
+   "expected_keywords": [
+    "contrastive",
+    "91.5"
+   ]
+  },
+  {
+   "id": "Q09",
+   "question": "How robust are transformers to image corruptions compared with CNNs?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "Transformers lose 11.7% vs 18.2%",
+   "relevant": [
+    [
+     "paper_g",
+     1
+    ],
+    [
+     "paper_g",
+     3
+    ]
+   ],
+   "facets": [
+    "robustness",
+    "comparison"
+   ],
+   "expected_keywords": [
+    "11.7",
+    "18.2"
+   ]
+  },
+  {
+   "id": "Q10",
+   "question": "What dataset and metrics does the hybrid ConvNeXt-attention paper use?",
+   "language": "en",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "ImageNet-100, top-1 accuracy and throughput",
+   "relevant": [
+    [
+     "paper_c",
+     2
+    ]
+   ],
+   "facets": [
+    "dataset",
+    "metric"
+   ],
+   "expected_keywords": [
+    "ImageNet-100",
+    "top-1"
+   ]
+  },
+  {
+   "id": "Q11",
+   "question": "Quels sont les avantages et limites des transformers pour la classification d'images ?",
+   "language": "fr",
+   "difficulty": "hard",
+   "answerable": true,
+   "expected_answer": "Meilleure précision/robustesse mais coût élevé",
+   "relevant": [
+    [
+     "paper_b",
+     1
+    ],
+    [
+     "paper_b",
+     3
+    ],
+    [
+     "paper_g",
+     1
+    ],
+    [
+     "paper_h",
+     1
+    ]
+   ],
+   "facets": [
+    "limitation",
+    "cost",
+    "result"
+   ],
+   "expected_keywords": [
+    "GPU"
+   ]
+  },
+  {
+   "id": "Q12",
+   "question": "Quel est le coût énergétique de l'entraînement des réseaux convolutifs ?",
+   "language": "fr",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "12.8 kWh",
+   "relevant": [
+    [
+     "paper_h",
+     1
+    ],
+    [
+     "paper_h",
+     3
+    ]
+   ],
+   "facets": [
+    "cost"
+   ],
+   "expected_keywords": [
+    "12.8"
+   ]
+  },
+  {
+   "id": "Q13",
+   "question": "Quelle est la précision du modèle hybride sur ImageNet-100 ?",
+   "language": "fr",
+   "difficulty": "medium",
+   "answerable": true,
+   "expected_answer": "93.8%",
+   "relevant": [
+    [
+     "paper_c",
+     1
+    ],
+    [
+     "paper_c",
+     3
+    ]
+   ],
+   "facets": [
+    "result",
+    "dataset"
+   ],
+   "expected_keywords": [
+    "93.8"
+   ]
+  },
+  {
+   "id": "Q14",
+   "question": "Comment l'apprentissage auto-supervisé aide-t-il quand il y a peu d'étiquettes ?",
+   "language": "fr",
+   "difficulty": "hard",
+   "answerable": true,
+   "expected_answer": "91.5% avec 10% des labels",
+   "relevant": [
+    [
+     "paper_f",
+     1
+    ],
+    [
+     "paper_f",
+     3
+    ]
+   ],
+   "facets": [
+    "method"
+   ],
+   "expected_keywords": [
+    "10%"
+   ]
+  },
+  {
+   "id": "Q15",
+   "question": "Which studies report limitations related to a single dataset?",
+   "language": "en",
+   "difficulty": "hard",
+   "answerable": true,
+   "expected_answer": "ResNet-Lite and the hybrid paper",
+   "relevant": [
+    [
+     "paper_a",
+     3
+    ],
+    [
+     "paper_c",
+     3
+    ]
+   ],
+   "facets": [
+    "limitation"
+   ],
+   "expected_keywords": [
+    "single"
+   ]
+  },
+  {
+   "id": "Q16",
+   "question": "Compare the methods and datasets used across the corpus for image classification.",
+   "language": "en",
+   "difficulty": "hard",
+   "answerable": true,
+   "expected_answer": "CNN, ViT, hybrid, distillation on ImageNet-100 and CIFAR-100",
+   "relevant": [
+    [
+     "paper_a",
+     2
+    ],
+    [
+     "paper_b",
+     2
+    ],
+    [
+     "paper_c",
+     2
+    ],
+    [
+     "paper_e",
+     2
+    ]
+   ],
+   "facets": [
+    "method",
+    "dataset",
+    "comparison"
+   ],
+   "expected_keywords": [
+    "CIFAR-100",
+    "ImageNet-100"
+   ]
+  },
+  {
+   "id": "Q17",
+   "question": "What is the F1-score of BERT on the GLUE benchmark?",
+   "language": "en",
+   "difficulty": "hard",
+   "answerable": false,
+   "expected_answer": "Not in corpus",
+   "relevant": [],
+   "facets": [],
+   "expected_keywords": []
+  },
+  {
+   "id": "Q18",
+   "question": "Which reinforcement learning algorithm wins on Atari games?",
+   "language": "en",
+   "difficulty": "hard",
+   "answerable": false,
+   "expected_answer": "Not in corpus",
+   "relevant": [],
+   "facets": [],
+   "expected_keywords": []
+  },
+  {
+   "id": "Q19",
+   "question": "Quel est le taux de mortalité du cancer du poumon en Tunisie ?",
+   "language": "fr",
+   "difficulty": "hard",
+   "answerable": false,
+   "expected_answer": "Hors corpus",
+   "relevant": [],
+   "facets": [],
+   "expected_keywords": []
+  },
+  {
+   "id": "Q20",
+   "question": "What is the price of GPU servers in 2026?",
+   "language": "en",
+   "difficulty": "hard",
+   "answerable": false,
+   "expected_answer": "Not in corpus",
+   "relevant": [],
+   "facets": [],
+   "expected_keywords": []
+  }
+ ]
+}
